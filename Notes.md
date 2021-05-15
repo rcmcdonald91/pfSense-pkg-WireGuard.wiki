@@ -25,7 +25,7 @@ curl -s https://packages.mced.tech/install/remove_repo.sh | sh
 ## pfsense 2.5.1
 
 ```
-curl -s https://packages.mced.tech/install/install_repo_main.sh | sh
+curl -s https://packages.mced.tech/install/install_repo_251.sh | sh
 ```
 
 Remove Repo 
