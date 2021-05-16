@@ -1,3 +1,3 @@
 Welcome to the pfSense-pkg-WireGuard wiki!
 
-[Installation](Installation)
+## installation instructions - [Installation](Installation)
