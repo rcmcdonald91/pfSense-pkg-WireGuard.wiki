@@ -14,7 +14,7 @@ Remove Repo
 curl -s https://packages.mced.tech/install/remove_repo.sh | sh
 ```
 
-## pfsense 2.5.1
+### pfsense 2.5.1
 
 Use this repo for 2.5.1 releases of pfSense. it follows that repository except provides more up to date builds
 
