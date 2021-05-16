@@ -28,3 +28,11 @@ Remove Repo
 curl -s https://packages.mced.tech/install/remove_repo.sh | sh
 ```
 
+## Method
+
+The ease method is to goto 
+
+`Diagnostics->Command Prompt->Execute Shell Command` paste in the command above and click on execute. Both to install and remove a repo. 
+
+
+
