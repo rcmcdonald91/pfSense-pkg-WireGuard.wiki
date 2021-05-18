@@ -48,12 +48,6 @@ poudriere -v ports -c -p ng_base_251 -B RELENG_2_5_1 -m git -U https://github.co
 ```
 
 
-
-#### Create Overlay Tree for wireguard modules
-```
-poudriere -v ports -c -p wg_overlay -U https://github.com/vajonam/pfSense-pkg-WireGuard-overlay -B master -m git
-```
-
 #### Create Overlay Tree for wireguard modules
 ```
 poudriere -v ports -c -p wg_package -U https://github.com/theonemcdonald/pfSense-pkg-WireGuard -B devel -m git
@@ -63,16 +57,16 @@ poudriere -v ports -c -p wg_package -U https://github.com/theonemcdonald/pfSense
 
 ### 2.5.1
 ```
-poudriere ports -u wg_overlay ; poudriere ports -u wg_package ; poudriere ports -u ng_base_251 
-poudriere -v bulk -j freebsd_12  -p ng_base_251 -O wg package -O wg_overlay -f build.package
+ poudriere ports -u wg_package ; poudriere ports -u ng_base_251 
+poudriere -v bulk -j freebsd_12  -p ng_base_251 -O wg_package -f build.package
 ```
 `build.package` is a file that contains one line `net/pfSense-pkg-WireGuard` 
 
 
 ### 2.6.x
 ```
-poudriere ports -u wg_overlay ; poudriere ports -u wg_package ; poudriere ports -u ng_base_devel; 
-poudriere -v bulk -j freebsd_12  -p ng_base_devel -O wg package -O wg_overlay -f build.package
+poudriere ports -u wg_package ; poudriere ports -u ng_base_devel; 
+poudriere -v bulk -j freebsd_12  -p ng_base_devel O wg_package -f build.package
 ```
 `build.package` is a file that contains one line `net/pfSense-pkg-WireGuard` 
 
