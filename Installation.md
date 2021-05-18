@@ -18,7 +18,6 @@ Remove Repo
 ```
 curl -s https://packages.mced.tech/install/remove_repo.sh | sh
 ```
-***
 
 ***
 ### pfsense 2.5.1
