@@ -58,7 +58,7 @@ poudriere -v ports -c -p wg_package -U https://github.com/theonemcdonald/pfSense
 ### 2.5.1
 ```
  poudriere ports -u wg_package ; poudriere ports -u ng_base_251 
-poudriere -v bulk -j freebsd_12  -p ng_base_251 -O wg_package -f build.package
+poudriere -v bulk -j freebsd_12-5x64  -p ng_base_251 -O wg_package -f build.package
 ```
 `build.package` is a file that contains one line `net/pfSense-pkg-WireGuard` 
 
@@ -66,7 +66,7 @@ poudriere -v bulk -j freebsd_12  -p ng_base_251 -O wg_package -f build.package
 ### 2.6.x
 ```
 poudriere ports -u wg_package ; poudriere ports -u ng_base_devel; 
-poudriere -v bulk -j freebsd_12  -p ng_base_devel O wg_package -f build.package
+poudriere -v bulk -j freebsd_12-5x64  -p ng_base_devel O wg_package -f build.package
 ```
 `build.package` is a file that contains one line `net/pfSense-pkg-WireGuard` 
 
