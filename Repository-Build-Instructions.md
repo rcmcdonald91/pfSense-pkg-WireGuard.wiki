@@ -44,7 +44,7 @@ poudriere -v ports -c -p ng_base_251 -B RELENG_2_5_1 -m git -U https://github.co
 Called `ng_base_devel` for netgate base devel, against the `devel` branch of  of the 
 
 ```
-poudriere -v ports -c -p ng_base_251 -B RELENG_2_5_1 -m git -U https://github.com/pfsense/FreeBSD-ports -B devel
+poudriere -v ports -c -p ng_base_devel -B devel -m git -U https://github.com/pfsense/FreeBSD-ports -B devel
 ```
 
 
