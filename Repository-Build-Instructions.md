@@ -1,4 +1,4 @@
-Base Setup
+# Base Setup
 
 ## Install 12.2 FreeBSD
 
@@ -19,6 +19,8 @@ fetch ftp://ftp.freebsd.org/pub/FreeBSD/releases/amd64/12.2-RELEASE/src.txz
 tar -C / -zxvf src.txz
 rm /tmp/src.txz
 ```
+
+# Repo Setup
 
 ## Create Jail
 ```
