@@ -33,18 +33,18 @@ First we create our base ports trees, here we select ports tree from the netgate
 
 ### BASE Ports Tree - 2.5.1
 
-Called `ng_base_251` for netgate base 251, against the `RELENG_2_5_1` branch of  of the 
+Called `ng_ports_251` for netgate base 251, against the `RELENG_2_5_1` branch of  of the 
 
 ```
-poudriere -v ports -c -p ng_base_251 -m git -U https://github.com/pfsense/FreeBSD-ports -B RELENG_2_5_1
+poudriere -v ports -c -p ng_ports_251 -m git -U https://github.com/pfsense/FreeBSD-ports -B RELENG_2_5_1
 ```
 
 ### BASE Ports Tree - 2.6.x (devel)
 
-Called `ng_base_devel` for netgate base devel, against the `devel` branch of  of the 
+Called `ng_ports_devel` for netgate base devel, against the `devel` branch of  of the 
 
 ```
-poudriere -v ports -c -p ng_base_devel -B devel -m git -U https://github.com/pfsense/FreeBSD-ports 
+poudriere -v ports -c -p ng_ports_devel -B devel -m git -U https://github.com/pfsense/FreeBSD-ports 
 ```
 
 
@@ -57,16 +57,16 @@ poudriere -v ports -c -p wg_package -U https://github.com/theonemcdonald/pfSense
 
 ### 2.5.1
 ```
-poudriere ports -u wg_package ; poudriere ports -u ng_base_251 
-poudriere -v bulk -j freebsd_12-5x64  -p ng_base_251 -O wg_package -f build.package
+poudriere ports -u wg_package ; poudriere ports -u ng_ports_251 
+poudriere -v bulk -j freebsd_12-5x64  -p ng_ports_251 -O wg_package -f build.package
 ```
 `build.package` is a file that contains one line `net/pfSense-pkg-WireGuard` 
 
 
 ### 2.6.x
 ```
-poudriere ports -u wg_package ; poudriere ports -u ng_base_devel; 
-poudriere -v bulk -j freebsd_12-5x64  -p ng_base_devel -O wg_package -f build.package
+poudriere ports -u wg_package ; poudriere ports -u ng_ports_devel; 
+poudriere -v bulk -j freebsd_12-5x64  -p ng_ports_devel -O wg_package -f build.package
 ```
 `build.package` is a file that contains one line `net/pfSense-pkg-WireGuard` 
 
