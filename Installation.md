@@ -1,6 +1,6 @@
 # AT YOUR OWN RISK!
 
-Firstly this is "at your own risk", this patches the pfSense UI, to allow it show non-official packages. It also downloads the certificate from the package repo, as well configuration that tells the package manager to include this repository. 
+Firstly this is "at your own risk", this patches the pfSense UI, to allow it to show non-official packages. It also downloads the certificate from the package repo, as well as the necessary configuration that tells the package manager to include this repository. 
 
 ### pfSense 2.6.0 
 
