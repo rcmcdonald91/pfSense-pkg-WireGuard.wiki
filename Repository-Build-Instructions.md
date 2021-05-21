@@ -22,10 +22,17 @@ rm /tmp/src.txz
 
 # Repo Setup
 
-## Create Jail
+## Creating Jails
+
+### amd64
 ```
 poudriere jail -c -j freebsd_12-5x64 -v 12.2-RELEASE
 ```
+### Armv7
+```
+poudriere jails -c -a arm.armv7 -j freebsd_12-2_armv7 -M /usr/local/poudriere/jails/freebsd_12-2_armv7/ -m null -x
+```
+where -M is the path to the extracted generic img (when copying the image from the mnt to a folder us cp -a to keep permissions
 
 ## Create Ports Trees
 
