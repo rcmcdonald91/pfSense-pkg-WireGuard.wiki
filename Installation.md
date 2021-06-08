@@ -2,6 +2,12 @@
 
 Firstly this is "at your own risk", this patches the pfSense UI, to allow it to show non-official packages. It also downloads the certificate from the package repo, as well as the necessary configuration that tells the package manager to include this repository. 
 
+Before starting make sure you uninstall any existing packages that might be older coming from the the netgate repo
+
+```
+pkf remove pfSense-pkg-WireGuard
+```
+
 ### pfSense 2.6.0 
 
 Ths repo is for the 2.6.x (or devel) branch of pfSense. it follows that repository except provides more up to date builds, depending on how long it takes Netgate to accept new features and changes into their repository. 
