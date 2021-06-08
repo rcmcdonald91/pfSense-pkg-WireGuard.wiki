@@ -23,10 +23,21 @@ curl -s https://packages.mced.tech/install/install_repo_devel.sh | sh
 Use this repo for 2.5.1 ports repo of pfSense. it follows that repository except provides more up to date pfSense WireGuard package builds. We will provide builds until netgate start supporting the 2.5.x branch 
 
 ```
-curl -s https://packages.mced.tech/install/install_repo.sh | sh
+curl -s https://packages.mced.tech/install/install_repo_251.sh | sh
 ```
 
 ***
+***
+### pfsense 2.5.2
+
+Use this repo for 2.5.1 ports repo of pfSense. it follows that repository except provides more up to date pfSense WireGuard package builds. We will provide builds until netgate start supporting the 2.5.x branch 
+
+```
+curl -s https://packages.mced.tech/install/install_repo_252.sh | sh
+```
+
+***
+
 
 ### Remove Repo 
 ```
