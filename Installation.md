@@ -8,7 +8,7 @@ Before starting make sure you uninstall any existing packages that might be olde
 pkf remove pfSense-pkg-WireGuard
 ```
 
-### pfSense 2.6.0 
+### pfSense 2.6.0 (devel)
 
 Ths repo is for the 2.6.x (or devel) branch of pfSense. it follows that repository except provides more up to date builds, depending on how long it takes Netgate to accept new features and changes into their repository. 
 
