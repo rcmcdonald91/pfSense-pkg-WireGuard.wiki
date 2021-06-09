@@ -43,7 +43,8 @@ curl -s https://packages.mced.tech/install/remove_repo.sh | sh
 
 The easy method is to goto 
 
-`Diagnostics->Command Prompt->Execute Shell Command` paste in the command above and click on execute. Both to install and remove a repo. Once the repo is installed, goto `System->Package Manager->Available Packages` and WireGuard should be installable. 
+* `Diagnostics->Command Prompt->Execute Shell Command` paste in the command above and click on execute. Both to install and remove a repo.
+* Once the repo is installed, goto `System->Package Manager->Available Packages` and WireGuard should be installable. 
 
 ## Installation -  Command line
 
