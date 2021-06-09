@@ -44,11 +44,20 @@ curl -s https://packages.mced.tech/install/remove_repo.sh | sh
 ```
 
 
-## Easy Method
+## Easy Method - Package Manager
 
 The easy method is to goto 
 
 `Diagnostics->Command Prompt->Execute Shell Command` paste in the command above and click on execute. Both to install and remove a repo. Once the repo is installed, goto `System->Package Manager->Available Packages` and WireGuard should be installable. 
+
+***
+## Command line or `Diagnostics->Command Prompt->Execute Shell Command`
+
+This is the fool proof method of installing the package, as it selects the `mced` repo which is our repo instead of the netgate repo. This might be needed in 2.5.2 or 21.05 where the package exists in the main netgate repo
+
+```
+pkg install -r mced pfSense-pkg-WireGuard
+``` 
 
 ## Script Details
 
