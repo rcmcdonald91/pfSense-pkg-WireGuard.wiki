@@ -53,15 +53,15 @@ The easy method is to goto
 
 ## Command line Method
 
-You can use an ssh/console command line or the `Diagnostics->Command Prompt->Execute Shell Command` 
+You can use a ssh/console command line or the `Diagnostics->Command Prompt->Execute Shell Command` 
 
-This is the fool proof method of installing the package, as it selects the `mced` repo which is our repo instead of the netgate repo. This might be needed in 2.5.2 or 21.05 where the package exists in the main netgate repo
+This is the fool proof method of installing the right package. It selects the `mced` repo which is our repo instead of the NetGate repo. This might be needed in 2.5.2 or 21.05 where the package exists in the main netgate repo and the latest package isn't installed. 
 
 ```
 pkg install -r mced pfSense-pkg-WireGuard
 ``` 
 
-After installing the package you might have to start the service manually the very first time. 
+After installing the package you may have to start the service manually the very first time. 
 
 ***
 ## Script Details
