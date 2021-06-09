@@ -16,8 +16,6 @@ Ths repo is for the 2.6.x (or devel) branch of pfSense. it follows that reposito
 curl -s https://packages.mced.tech/install/install_repo_devel.sh | sh
 ```
 
-
-***
 ### pfsense 2.5.1
 
 Use this repo for 2.5.1 ports repo of pfSense. it follows that repository except provides more up to date pfSense WireGuard package builds. We will provide builds until netgate start supporting the 2.5.x branch 
@@ -26,7 +24,6 @@ Use this repo for 2.5.1 ports repo of pfSense. it follows that repository except
 curl -s https://packages.mced.tech/install/install_repo_251.sh | sh
 ```
 
-***
 ### pfsense 2.5.2
 
 Use this repo for 2.5.1 ports repo of pfSense. it follows that repository except provides more up to date pfSense WireGuard package builds. We will provide builds until netgate start supporting the 2.5.x branch 
@@ -35,9 +32,6 @@ Use this repo for 2.5.1 ports repo of pfSense. it follows that repository except
 curl -s https://packages.mced.tech/install/install_repo_252.sh | sh
 ```
 
-***
-
-
 ### Remove Repo 
 ```
 curl -s https://packages.mced.tech/install/remove_repo.sh | sh
@@ -45,13 +39,13 @@ curl -s https://packages.mced.tech/install/remove_repo.sh | sh
 
 ***
 
-## Easy Method - Package Manager
+## Installation - Package Manager
 
 The easy method is to goto 
 
 `Diagnostics->Command Prompt->Execute Shell Command` paste in the command above and click on execute. Both to install and remove a repo. Once the repo is installed, goto `System->Package Manager->Available Packages` and WireGuard should be installable. 
 
-## Command line Method
+## Installation -  Command line
 
 You can use a ssh/console command line or the `Diagnostics->Command Prompt->Execute Shell Command` 
 
@@ -63,8 +57,9 @@ pkg install -r mced pfSense-pkg-WireGuard
 
 After installing the package you may have to start the service manually the very first time. 
 
+
 ***
-## Script Details
+#### Script Details
 
 ```
 #!/bin/sh
@@ -88,7 +83,7 @@ pkg update
 
 ```
 
-### Patch Details - This allows the UI to show non-official packages to the use so it allows GUI based installation
+#### Patch Details - This allows the UI to show non-official packages to the use so it allows GUI based installation
 
 
 ```
