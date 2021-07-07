@@ -57,7 +57,7 @@ poudriere -v ports -c -p ng_ports_devel -B devel -m git -U https://github.com/pf
 
 #### Create Overlay Tree for wireguard modules
 ```
-poudriere -v ports -c -p wg_package -U https://github.com/theonemcdonald/pfSense-pkg-WireGuard -B devel -m git
+poudriere -v ports -c -p wg_package -U https://github.com/theonemcdonald/pfSense-pkg-WireGuard -B main -m git
 ```
 
 ## Update and Build Ports
